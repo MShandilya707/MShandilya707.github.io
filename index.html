@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mayank Shandilya is a robotics and autonomous systems engineer working across perception, robot learning, embedded systems and real-world autonomy.">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Mayank Shandilya — Robotics & Autonomous Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="wordmark" href="#top" aria-label="Mayank Shandilya, home">
+      <span class="wordmark-mark">MS</span>
+      <span class="wordmark-name">Mayank Shandilya</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+      <span>Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="assets/mayank-shandilya-resume.pdf" target="_blank" rel="noreferrer">Résumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Mayank Shandilya · Singapore</p>
+        <h1 id="hero-title">Robotics and<br>Autonomous<br>Systems Engineer.</h1>
+        <p class="hero-intro">I design and build autonomous systems that combine perception, planning, embedded hardware and real-world testing.</p>
+        <div class="hero-links">
+          <a class="text-link" href="#work">Selected work</a>
+          <a class="text-link" href="assets/mayank-shandilya-resume.pdf" target="_blank" rel="noreferrer">Résumé</a>
+        </div>
+        <div class="hero-disciplines" aria-label="Focus areas">
+          <span>Autonomy</span>
+          <span>Perception</span>
+          <span>Robot learning</span>
+          <span>Embedded systems</span>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/robotx-hero.jpg" alt="Autonomous surface vessel operating on the Maritime RobotX course" fetchpriority="high">
+        <figcaption>
+          <span>Maritime RobotX 2026</span>
+          <span>Queensland, Australia</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="work-intro section" id="work" aria-labelledby="work-title">
+      <p class="section-kicker">Selected work</p>
+      <div class="section-heading-row">
+        <h2 id="work-title">Robots built for<br>the real world.</h2>
+        <p>Projects spanning field robotics, embodied AI and connected hardware—designed, integrated and tested beyond simulation.</p>
+      </div>
+    </section>
+
+    <article class="project project-robotx section" aria-labelledby="robotx-title">
+      <div class="project-heading reveal">
+        <div>
+          <p class="project-meta">01 · Maritime autonomy · 2024—2026</p>
+          <h3 id="robotx-title">Maritime RobotX<br>Autonomous Surface Vehicle</h3>
+        </div>
+        <p class="project-summary">Leading a multidisciplinary team building autonomous surface, aerial and underwater systems for one of the world’s major university robotics competitions.</p>
+      </div>
+
+      <figure class="project-hero-image reveal">
+        <img src="assets/robotx-field.jpg" alt="Autonomous surface vessel on the Maritime RobotX competition field" loading="lazy">
+      </figure>
+
+      <div class="project-body reveal">
+        <div class="project-narrative">
+          <p class="lead">From mission requirements to deployment.</p>
+          <p>As Team Lead at Archimedes Autonomous Vehicles, I coordinate a 40+ member team across six sub-teams. My work connects perception, controls, mechanical integration and structured field testing into one deployable autonomy stack.</p>
+          <p>I also developed an autonomous water-shooter using ZED 2i stereo vision and Ouster LiDAR for aperture localisation and iterative aim correction—closing the loop from detection to actuation on the competition course.</p>
+        </div>
+        <dl class="project-facts">
+          <div><dt>Role</dt><dd>Team Lead</dd></div>
+          <div><dt>Team</dt><dd>40+ members · 6 sub-teams</dd></div>
+          <div><dt>Stack</dt><dd>ROS 2, ZED 2i, Ouster LiDAR</dd></div>
+          <div><dt>Recognition</dt><dd>#1 team video · #5 design documentation</dd></div>
+        </dl>
+      </div>
+
+      <div class="robotx-gallery reveal" aria-label="RobotX project gallery">
+        <button class="gallery-image gallery-image-tall" data-lightbox="assets/robotx-build.jpg" aria-label="Open hands-on engineering photograph">
+          <img src="assets/robotx-build.jpg" alt="Hands-on integration work on the RobotX vessel" loading="lazy">
+        </button>
+        <button class="gallery-image" data-lightbox="assets/robotx-detail.jpg" aria-label="Open vessel hardware detail photograph">
+          <img src="assets/robotx-detail.jpg" alt="Sensor and hardware integration detail on the autonomous vessel" loading="lazy">
+        </button>
+        <button class="gallery-image" data-lightbox="assets/robotx-team.jpg" aria-label="Open RobotX team photograph">
+          <img src="assets/robotx-team.jpg" alt="Archimedes Autonomous Vehicles team at Maritime RobotX" loading="lazy">
+        </button>
+      </div>
+    </article>
+
+    <article class="project project-vla" aria-labelledby="vla-title">
+      <div class="section project-vla-inner">
+        <div class="project-heading project-heading-light reveal">
+          <div>
+            <p class="project-meta">02 · Embodied AI · 2026—present</p>
+            <h3 id="vla-title">Human-in-the-Loop<br>VLA Manipulation</h3>
+          </div>
+          <p class="project-summary">Training a vision-language-action system to complete manipulation tasks and respond to human corrective signals when the first attempt goes wrong.</p>
+        </div>
+
+        <div class="vla-system reveal" role="img" aria-label="Vision-language-action manipulation pipeline">
+          <div class="vla-stage">
+            <span class="vla-stage-index">01</span>
+            <strong>Observe</strong>
+            <span>RGB scene + language instruction</span>
+          </div>
+          <div class="vla-connector" aria-hidden="true"></div>
+          <div class="vla-stage vla-stage-accent">
+            <span class="vla-stage-index">02</span>
+            <strong>Infer</strong>
+            <span>Pi 0.5 action policy</span>
+          </div>
+          <div class="vla-connector" aria-hidden="true"></div>
+          <div class="vla-stage">
+            <span class="vla-stage-index">03</span>
+            <strong>Act</strong>
+            <span>UR5 manipulation trajectory</span>
+          </div>
+          <div class="vla-feedback" aria-hidden="true">
+            <span>Human correction · Qwen recognition · recovery attempt</span>
+          </div>
+        </div>
+
+        <div class="metric-grid reveal">
+          <div class="metric"><strong>1,000+</strong><span>manipulation episodes collected</span></div>
+          <div class="metric"><strong>65%</strong><span>task success across attempts</span></div>
+          <div class="metric"><strong>~70%</strong><span>corrective-action recognition</span></div>
+        </div>
+
+        <div class="project-body project-body-dark reveal">
+          <div class="project-narrative">
+            <p class="lead">Recovery, not just repetition.</p>
+            <p>I trained a Pi 0.5 Vision-Language-Action model for pick-and-place tasks, then integrated a lightweight Qwen-based recogniser for human corrective actions. A cross-arm signal can trigger a wrong-object return attempt, adding a practical human feedback loop to the manipulation pipeline.</p>
+          </div>
+          <dl class="project-facts">
+            <div><dt>Platform</dt><dd>UR5 + custom gripper</dd></div>
+            <div><dt>Models</dt><dd>Pi 0.5, Qwen</dd></div>
+            <div><dt>Tools</dt><dd>Python, PyTorch</dd></div>
+            <div><dt>Focus</dt><dd>Data quality, manipulation, recovery</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+
+    <article class="project project-uwb section" aria-labelledby="uwb-title">
+      <div class="project-heading reveal">
+        <div>
+          <p class="project-meta">03 · Connected hardware · Dyson Product Development Challenge</p>
+          <h3 id="uwb-title">WorkWave<br>UWB Safety Wearable</h3>
+        </div>
+        <p class="project-summary">An attach-on safety system that gives workers wearing hearing protection personalised, directional hazard alerts in noisy industrial environments.</p>
+      </div>
+
+      <div class="uwb-system reveal">
+        <div class="uwb-visual" aria-hidden="true">
+          <svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg">
+            <g fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="112" cy="90" r="16"/><circle cx="610" cy="78" r="16"/><circle cx="650" cy="352" r="16"/>
+              <path d="M128 96 358 218M594 89 390 218M634 344 390 244" stroke-dasharray="6 8"/>
+              <circle cx="375" cy="232" r="48" fill="#f7f7f4"/>
+              <path d="M359 226c0-14 8-26 18-26s18 12 18 26v22h-36z"/>
+              <path d="M347 229v17m60-17v17"/>
+              <path d="M423 232h94"/>
+              <rect x="517" y="198" width="158" height="68" rx="34" fill="#151515" stroke="#151515"/>
+            </g>
+            <g font-family="IBM Plex Mono, monospace" font-size="14" fill="currentColor">
+              <text x="70" y="55">ANCHOR 01</text><text x="568" y="43">ANCHOR 02</text><text x="608" y="397">ANCHOR 03</text>
+              <text x="340" y="300">UWB TAG</text><text x="540" y="239" fill="#f7f7f4">ALERT</text>
+            </g>
+          </svg>
+        </div>
+        <div class="uwb-copy">
+          <p class="lead">Position, orientation, warning.</p>
+          <p>I developed the trilateration-based positioning software and integrated the UWB tag-and-anchor hardware into the wearable prototype. The wider system combined an IMU, ESP32-S3, MQTT and local actuators to turn position and orientation data into individual alerts.</p>
+          <div class="uwb-results">
+            <div><strong>20%</strong><span>lower error margin after calibration</span></div>
+            <div><strong>50 m</strong><span>stable outdoor readings</span></div>
+            <div><strong>100 m</strong><span>maximum observed reception</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="uwb-gallery reveal" aria-label="WorkWave project evidence">
+        <button data-lightbox="assets/uwb-prototype-slide.png" aria-label="Open WorkWave prototype slide">
+          <img src="assets/uwb-prototype-slide.png" alt="WorkWave earmuff prototype with UWB and IMU hardware" loading="lazy">
+          <span>Wearable prototype</span>
+        </button>
+        <button data-lightbox="assets/uwb-calibration-slide.png" aria-label="Open UWB calibration results slide">
+          <img src="assets/uwb-calibration-slide.png" alt="Three-anchor UWB localisation and calibration results" loading="lazy">
+          <span>Trilateration + calibration</span>
+        </button>
+        <button data-lightbox="assets/uwb-outdoor-slide.png" aria-label="Open UWB outdoor range test slide">
+          <img src="assets/uwb-outdoor-slide.png" alt="Outdoor UWB range test route and results" loading="lazy">
+          <span>Outdoor range testing</span>
+        </button>
+      </div>
+    </article>
+
+    <section class="more-work section" aria-labelledby="more-work-title">
+      <p class="section-kicker">Technical project</p>
+      <h2 id="more-work-title">Real-Time Monocular Depth<br>and 3D Reconstruction</h2>
+      <div class="compact-project reveal">
+        <div class="compact-diagram" aria-label="ROS 2 depth perception pipeline">
+          <div><span>01</span><strong>Camera</strong><small>ROS 2 ingestion</small></div>
+          <div><span>02</span><strong>Depth</strong><small>PyTorch inference</small></div>
+          <div><span>03</span><strong>Point cloud</strong><small>C++ conversion</small></div>
+          <div><span>04</span><strong>Visualise</strong><small>RViz output</small></div>
+        </div>
+        <div class="compact-copy">
+          <p>Built a modular ROS 2 pipeline for camera ingestion, monocular-depth inference and dense depth-map conversion into real-time 3D point clouds.</p>
+          <div class="compact-metrics">
+            <span><strong>20 FPS</strong> on Jetson Orin Nano</span>
+            <span><strong>4 m</strong> usable reconstruction</span>
+          </div>
+          <p class="tech-line">ROS 2 · C++ · Python · PyTorch · OpenCV · RViz</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience" aria-labelledby="experience-title">
+      <p class="section-kicker">Experience</p>
+      <div class="section-heading-row">
+        <h2 id="experience-title">Building across<br>disciplines.</h2>
+        <p>Robotics leadership, physical system integration and production-scale data engineering.</p>
+      </div>
+      <div class="experience-list reveal">
+        <article>
+          <span class="experience-date">Aug 2024—present</span>
+          <div><h3>Archimedes Autonomous Vehicles, NTU</h3><p>Team Lead · Autonomous surface, aerial and underwater robots</p></div>
+        </article>
+        <article>
+          <span class="experience-date">Jan—Jun 2026</span>
+          <div><h3>Griffin Labs, LionsBot International</h3><p>Mechatronics Engineering Intern · Humanoid arms, teleoperation and mobile platforms</p></div>
+        </article>
+        <article>
+          <span class="experience-date">May—Jul 2025</span>
+          <div><h3>PwC Singapore</h3><p>Digital, Cloud and Data Intern · PySpark and SQL data pipelines</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="section-kicker">About</p>
+        <h2 id="about-title">I like systems that<br>have to work outside<br>the lab.</h2>
+      </div>
+      <div class="about-copy reveal">
+        <p>I’m a Mechanical Engineering undergraduate in the Robotics and Mechatronics stream at Nanyang Technological University, Singapore.</p>
+        <p>My work sits where software meets hardware: robot perception, autonomous behaviour, embedded sensing and the integration work that turns individual components into dependable systems.</p>
+        <p>Currently completing my degree and looking for opportunities to build ambitious robotic products with strong engineering teams.</p>
+        <dl>
+          <div><dt>Education</dt><dd>B.Eng. Mechanical Engineering, NTU</dd></div>
+          <div><dt>Expected</dt><dd>May 2027</dd></div>
+          <div><dt>Recognition</dt><dd>Dean’s List · AY2025–26</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <p class="section-kicker">Contact</p>
+      <h2 id="contact-title">Let’s build something<br>that moves.</h2>
+      <div class="contact-row">
+        <a href="mailto:mshandilya707@gmail.com">mshandilya707@gmail.com</a>
+        <div>
+          <a href="https://www.linkedin.com/in/mayank-shandilya-9352b51a8" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/MShandilya707" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="assets/mayank-shandilya-resume.pdf" target="_blank" rel="noreferrer">Résumé</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Mayank Shandilya</span>
+    <span>Robotics · Autonomy · Singapore</span>
+    <span>© 2026</span>
+  </footer>
+
+  <dialog class="lightbox" data-lightbox-dialog aria-label="Expanded project image">
+    <button type="button" aria-label="Close image" data-lightbox-close>Close</button>
+    <img src="" alt="" data-lightbox-image>
+  </dialog>
+</body>
+</html>
